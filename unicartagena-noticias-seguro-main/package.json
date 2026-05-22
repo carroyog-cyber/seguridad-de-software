@@ -1,0 +1,28 @@
+{
+  "name": "unicartagena-noticias-seguro",
+  "version": "1.0.0",
+  "description": "Portal de noticias de la Universidad de Cartagena con sistema de login seguro y bloqueo exponencial",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js"
+  },
+  "keywords": [
+    "universidad",
+    "cartagena",
+    "noticias",
+    "seguridad",
+    "login",
+    "bloqueo",
+    "owasp"
+  ],
+  "author": "luisanchx-bit",
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "express": "^4.18.2",
+    "express-session": "^1.18.0",
+    "helmet": "^7.1.0",
+    "sqlite3": "^5.1.7"
+  }
+}
